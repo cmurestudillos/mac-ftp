@@ -9,6 +9,9 @@
   },
   "main": "main.js",
   "packageManager": "pnpm@12.10.1",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "postinstall": "install-electron",
     "start": "electron .",

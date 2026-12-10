@@ -4,7 +4,8 @@ allowBuilds:
 overrides:
   tmp: "~0.2.6"
   form-data: "^4.0.6"
-  tar: "^7.5.18"
+  tar: "^8.0.2"
+  cross-spawn: "^7.1.2"
   undici: "^6.29.1"
   js-yaml: "^4.3.2"
   fast-uri: "^3.1.9"
@@ -17,3 +18,6 @@ overrides:
   # corregido en la 11.x y forzarla rompería eslint/@electron/* (3.x exporta una
   # función por defecto) o cambiaría qué archivos empaqueta electron-builder
   # (pide ^10). Riesgo bajo: los patrones glob son del propio proyecto.
+  # glob (GHSA-c6wh-w8c3-cv3g) tampoco: solo está corregido en la 14.x y
+  # @electron/asar/rimraf usan la API de callbacks de glob 7. Riesgo bajo: solo
+  # afecta a patrones `ignore` absolutos con llaves en la ruta, en tiempo de build.
