@@ -125,8 +125,8 @@ El workflow `.github/workflows/release.yml` compila los instaladores de Windows 
    y en los textos de respaldo de `docs/index.html` (`heroVersion` y `releaseTag`). Abre un PR a `master`.
 2. Fusiona el PR (squash) y actualiza `master`: `git checkout master && git pull`.
 3. Crea el tag sobre `master`, que debe coincidir con `package.json`, y súbelo:
-   `git tag -a v1.2.1 -m "v1.2.1"` y `git push origin v1.2.1`. Fusionar el PR no crea el tag.
-4. En _Actions_ espera a que **Release v1.2.1** termine (borrador + Windows + macOS + Linux).
+   `git tag -a vX.Y.Z -m "vX.Y.Z"` y `git push origin vX.Y.Z`. Fusionar el PR no crea el tag.
+4. En _Actions_ espera a que **Release vX.Y.Z** termine (borrador + Windows + macOS + Linux).
 5. Revisa el borrador en _Releases_ y pulsa **Publish release**: las descargas de la web pasan solas a la nueva versión.
 6. Lleva `master` a `develop`: `git checkout develop && git merge --ff-only master && git push`.
 
